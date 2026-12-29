@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact: Zufis Technologies</title>
+<meta name="description" content="Contact Zufis Technologies LLC about a project, a role, or company administration.">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://zufistech.com/contact.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead" data-over="dark">
+  <div class="shell masthead__inner">
+    <a class="wordmark" href="index.html">
+      <svg class="wordmark__glyph" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <defs><linearGradient id="wm1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#1688ED"/><stop offset="1" stop-color="#16B8B0"/>
+        </linearGradient></defs>
+        <rect width="64" height="64" rx="14" fill="currentColor" opacity="0.14"/>
+        <path d="M18 18h28v7.4L28.6 39.2H46V46H18v-7.4l17.4-13.8H18Z" fill="url(#wm1)"/>
+      </svg>
+      Zufis Technologies
+    </a>
+
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link" href="services.html">What we do</a></li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+        <li><a class="nav__link" href="careers.html">Careers</a></li>
+        <li><a class="nav__cta" href="contact.html" aria-current="page">Start a conversation</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="pagehead">
+    <div class="shell">
+      <h1>Start a conversation</h1>
+      <p>
+        Describe the problem in a paragraph or two. We reply to everything,
+        including to say that something is not a fit.
+      </p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="shell split">
+
+      <div class="contactcard">
+        <div>
+          <h3>Projects and general enquiries</h3>
+          <p><a href="mailto:contact@zufistech.com">contact@zufistech.com</a></p>
+        </div>
+        <div>
+          <h3>Careers and subcontracting</h3>
+          <p><a href="mailto:careers@zufistech.com">careers@zufistech.com</a></p>
+        </div>
+        <div>
+          <h3>Contracts, registration and invoicing</h3>
+          <p><a href="mailto:admin@zufistech.com">admin@zufistech.com</a></p>
+        </div>
+        <div>
+          <h3>Accounts payable</h3>
+          <p><a href="mailto:billing@zufistech.com">billing@zufistech.com</a></p>
+        </div>
+        <div>
+          <h3>Registered office</h3>
+          <address>
+            Zufis Technologies LLC<br>
+            Vermont, United States
+          </address>
+        </div>
+      </div>
+
+      <!--
+        Form delivery
+        -------------
+        This form posts to Formspree. To activate it:
+          1. Create a free account at formspree.io
+          2. Make a new form, set the notification address to contact@zufistech.com
+          3. Replace YOUR_FORM_ID below with the id Formspree gives you
+        Until that is done the form will not submit anywhere. The email
+        addresses above work regardless.
+      -->
+      <form class="form"
+            action="https://formspree.io/f/YOUR_FORM_ID"
+            method="POST">
+
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <span class="hint">We reply to this address and use it for nothing else.</span>
+        </div>
+
+        <div class="field">
+          <label for="org">Organisation</label>
+          <input id="org" name="organisation" type="text" autocomplete="organization">
+        </div>
+
+        <div class="field">
+          <label for="area">What is this about</label>
+          <select id="area" name="area">
+            <option>A software project</option>
+            <option>Health technology</option>
+            <option>Quality or regulatory work</option>
+            <option>A review or second opinion</option>
+            <option>Careers</option>
+            <option>Something else</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">The problem, briefly</label>
+          <textarea id="message" name="message" required
+                    placeholder="What you are trying to do, what is in the way, and any deadline you are working to."></textarea>
+        </div>
+
+        <!-- Spam trap: hidden from people, filled in by bots -->
+        <div class="sr" aria-hidden="true">
+          <label for="company-website">Leave this field empty</label>
+          <input id="company-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button class="btn btn--solid btn--wide" type="submit">Send message</button>
+
+        <p class="form__note">
+          What you send is used to answer your enquiry and is kept for as long
+          as that correspondence is active. Read the
+          <a class="tlink" href="privacy.html">privacy notice</a> for the
+          detail.
+        </p>
+      </form>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="shell">
+    <div class="foot__grid">
+      <div>
+        <span class="wordmark">
+          <svg class="wordmark__glyph" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+            <defs><linearGradient id="wm2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#1688ED"/><stop offset="1" stop-color="#16B8B0"/>
+            </linearGradient></defs>
+            <rect width="64" height="64" rx="14" fill="#ffffff" opacity="0.1"/>
+            <path d="M18 18h28v7.4L28.6 39.2H46V46H18v-7.4l17.4-13.8H18Z" fill="url(#wm2)"/>
+          </svg>
+          Zufis Technologies
+        </span>
+        <p class="foot__about">
+          A Vermont limited liability company. Software, quality and regulatory
+          engineering for organisations that answer to a regulator.
+        </p>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">What we do</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Areas</h2>
+        <ul>
+          <li><a href="services.html#health">Health</a></li>
+          <li><a href="services.html#software">Software Labs</a></li>
+          <li><a href="services.html#quality">Quality &amp; Regulatory</a></li>
+          <li><a href="services.html#consulting">Consulting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Get in touch</h2>
+        <ul>
+          <li><a href="mailto:contact@zufistech.com">contact@zufistech.com</a></li>
+          <li><a href="mailto:careers@zufistech.com">careers@zufistech.com</a></li>
+          <li><a href="mailto:admin@zufistech.com">admin@zufistech.com</a></li>
+          <li><a href="privacy.html">Privacy notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__base">
+      <span>&copy; <span data-year>2026</span> Zufis Technologies LLC. All rights reserved.</span>
+      <span>Registered in Vermont, United States</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
