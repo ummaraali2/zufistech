@@ -83,18 +83,16 @@
       </div>
 
       <!--
-        Form delivery
-        -------------
-        This form posts to Formspree. To activate it:
-          1. Create a free account at formspree.io
-          2. Make a new form, set the notification address to contact@zufistech.com
-          3. Replace YOUR_FORM_ID below with the id Formspree gives you
-        Until that is done the form will not submit anywhere. The email
-        addresses above work regardless.
+        Form delivery: Web3Forms. The access key is a publishable key, safe in
+        public HTML. Restrict it to zufistech.com in the Web3Forms dashboard.
       -->
       <form class="form"
-            action="https://formspree.io/f/YOUR_FORM_ID"
+            action="https://api.web3forms.com/submit"
             method="POST">
+
+        <input type="hidden" name="access_key" value="9958412f-97c6-49ef-9e0d-3f2aaec57954">
+        <input type="hidden" name="subject" value="Enquiry via zufistech.com">
+        <input type="hidden" name="from_name" value="Zufis Technologies contact form">
 
         <div class="field">
           <label for="name">Your name</label>
@@ -133,7 +131,7 @@
         <!-- Spam trap: hidden from people, filled in by bots -->
         <div class="sr" aria-hidden="true">
           <label for="company-website">Leave this field empty</label>
-          <input id="company-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          <input id="company-website" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off">
         </div>
 
         <button class="btn btn--solid btn--wide" type="submit">Send message</button>
